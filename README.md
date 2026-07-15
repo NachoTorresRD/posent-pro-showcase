@@ -1,20 +1,56 @@
-# POSENT PRO V1.0 — Public Showcase & Landing Page
+# POS NT Landing Page
 
-Repositorio público oficial para la presentación comercial, vitrina digital y demostración de **POSENT PRO V1.0**.
+Landing page moderna para el sistema POS NT, desarrollada con HTML, CSS y Bootstrap.
 
-## 🚀 Características de la Landing Page
-- **Punto de Venta & Sistema POS**: Presentación comercial del sistema de caja rápida, soporte de impresoras térmicas USB/Bluetooth y lector de código de barras.
-- **Taller de Reparaciones**: Demostración del módulo de gestión de servicio técnico para equipos celulares, laptops y electrónica.
-- **Integración con Whabot Pro**: Presentación del bot de notificaciones automáticas vía WhatsApp.
-- **Facturación Electrónica DGII**: Módulo de comprobantes e-CF autorizados (B01, B02, B14, B15) y estructuras 606/607.
-- **Showcase Interactivo en WebP**: Galería multimedia optimizada con carga ultra rápida (<100KB por recurso).
+## Características
 
-## 🌐 Despliegue Directo
-Este proyecto estático está preparado para desplegarse con 1 clic en:
-- **Vercel**
-- **Netlify**
-- **GitHub Pages**
-- **Cloudflare Pages**
+- Diseño moderno y responsive
+- Animaciones suaves con AOS (Animate On Scroll)
+- Optimizado para dispositivos móviles
+- Integración con Bootstrap 5
+- Efectos visuales modernos
 
-## 📄 Licencia & Derechos
-© 2026 POSENT PRO. Todos los derechos reservados.
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- Bootstrap 5.3.2
+- Font Awesome 6.5.1
+- AOS (Animate On Scroll)
+
+## Estructura del proyecto
+
+```
+.
+├── index.html
+├── css/
+│   └── styles.css
+├── img/
+│   └── hero-image.svg
+└── README.md
+```
+
+## Instalación
+
+1. Clona este repositorio:
+```bash
+git clone https://github.com/Emprndefast/pos-nt-rd-landing.git
+```
+
+2. Abre el archivo `index.html` en tu navegador web preferido.
+
+## Desarrollo
+
+Para realizar modificaciones en el proyecto:
+
+1. Modifica los archivos HTML y CSS según necesites
+2. Las imágenes deben colocarse en la carpeta `img/`
+3. Los estilos personalizados se encuentran en `css/styles.css`
+
+## Contribuir
+
+Las contribuciones son bienvenidas. Por favor, abre un issue primero para discutir los cambios que deseas realizar.
+
+## Licencia
+
+Este proyecto está bajo la Licencia MIT. 
