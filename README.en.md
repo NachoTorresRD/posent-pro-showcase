@@ -1,74 +1,76 @@
-# 🚀 POSENT PRO V1.0 — Commercial Web Showcase
+# 🚀 POSENT PRO V1.0 — Public commercial showcase
 
 <p align="center">
-  <a href="./README.md">es Español</a> | <b>us English</b>
+  <a href="./README.md">🇪🇸 Español</a> | <b>🇺🇸 English</b>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/RELEASE-v1.0.0-blue?style=flat-square" alt="Release">
-  <img src="https://img.shields.io/badge/MODULES-5_IN_1-purple?style=flat-square" alt="Modules">
-  <img src="https://img.shields.io/badge/DGII_READY-100%25-emerald?style=flat-square" alt="DGII">
-  <img src="https://img.shields.io/badge/WHABOT_PRO-INTEGRATED-cyan?style=flat-square" alt="Whabot">
-  <img src="https://img.shields.io/badge/SATISFACTION-4.9%2F5.0-orange?style=flat-square" alt="Rating">
-  <img src="https://img.shields.io/badge/LICENSE-PROPRIETARY-red?style=flat-square" alt="License">
+  <img src="https://img.shields.io/badge/PRODUCT-POSENT_PRO-purple?style=flat-square" alt="Product">
+  <img src="https://img.shields.io/badge/STATUS-PUBLIC_SHOWCASE-emerald?style=flat-square" alt="Status">
+  <img src="https://img.shields.io/badge/LANDING-APACHE--2.0-red?style=flat-square" alt="Landing license">
 </p>
 
 <p align="center">
-  <b>The Smart Point of Sale (POS), Equipment Repair Shop, E-Invoicing & Automated WhatsApp Integration System.</b>
+  <b>A point-of-sale product for sales, inventory, customers, receipts, reports, and analytics, with features for stores and repair shops.</b>
 </p>
 
 <p align="center">
-  <a href="https://posntrd.online/landing/index.html"><b>🌟 View Live Web Interactive Showcase</b></a>
+  <a href="https://posentrd.com"><b>Visit POSENT</b></a> ·
+  <a href="https://free.posentrd.com"><b>Open POSENT Free</b></a>
 </p>
 
 <p align="center">
-  <img src="./img/WHABOT-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO & WHABOT PRO" width="100%" style="border-radius: 16px;">
+  <img src="./img/WHABOT-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO and Whabot Pro" width="100%" style="border-radius: 16px;">
 </p>
 
----
+> [!IMPORTANT]
+> This repository contains only the public landing page, documentation, and showcase assets. It does not contain the commercial application source code or production code, which remain private.
 
-## ⚡ High-Performance Integrated Modules
+## Main features
 
-| POSENT PRO Module | Commercial Description | Key Feature |
-|---|---|---|
-| **⚡ Fast Sales & POS Cash Register** | Ultra-fast billing interface with daily shift reports & thermal tickets. | Processes sales in `< 4s` with barcode scanners |
-| **🛠️ Equipment Repair Shop PRO** | End-to-end technical service control for smartphones, laptops & electronics. | QR/Barcode label printing & IMEI tracking |
-| **💬 Whabot Pro WhatsApp Bot** | Automated PDF invoice delivery & *"Repair Completed"* notifications. | Instant customer updates without manual intervention |
-| **🧾 DGII E-Invoicing** | Authorized fiscal tax receipts (B01, B02, B14, B15) & 606/607 tax reports. | 100% Tax compliance for Dominican Republic & LATAM |
-| **📦 Multi-Branch Inventory** | Smart Kardex, retail/wholesale pricing & low stock alerts. | Multi-user real-time cloud sync |
+| Module | Scope |
+| --- | --- |
+| Sales and receipts | Sales registration and receipt generation for daily operations. |
+| Inventory | Product organization and stock tracking. |
+| Customers | Customer records and commercial activity lookup. |
+| Reports and analytics | Sales and inventory information tracking. |
+| Repair shop | Repair job registration and tracking. |
 
----
+## Module status
 
-## 🖼️ System Gallery
+Legend: ✅ Available · 🧪 In testing · 🚧 In development · 🗺️ Roadmap
+
+| Module | Status | Note |
+| --- | --- | --- |
+| Sales, receipts, inventory, and customers | ✅ Available | Core POS operations. |
+| Reports and analytics | ✅ Available | Commercial tracking. |
+| Repair shop | ✅ Available | Features for stores and repair shops. |
+| Whabot integration | 🗺️ Roadmap | Planned notifications and automations; scope will depend on implementation. |
+| Fiscal module and DGII compatibility | 🚧 In development | Subject to applicable requirements and validation; not presented as certified or authorized. |
+
+## Integrations
+
+Connections to external services are intended to use APIs and webhooks. Whabot integration is described as planned without claiming that every workflow is available.
+
+## Gallery
 
 <p align="center">
-  <img src="./img/POSENT-PRO -TU NEGOCIO EN UN SOLO LUGAR.webp" alt="POSENT PRO All in One" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
-  <br>
-  <i>Manage your entire business operations from a unified control dashboard.</i>
+  <img src="./img/posent-pro-todo-en-un-lugar.webp" alt="POSENT PRO — centralized operations" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
 </p>
 
 <p align="center">
-  <img src="./img/POSENT-PRO-TIENDAS Y TALLERS.webp" alt="Stores & Repair Shops" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
-  <br>
-  <i>Tailored for Tech Stores, Spare Parts Retailing & Service Centers.</i>
+  <img src="./img/posent-pro-tiendas-talleres.webp" alt="POSENT PRO — stores and repair shops" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
 </p>
 
 <p align="center">
-  <img src="./img/WHABOT-PRO-x-POSENT PRO.webp" alt="Whabot Pro Integration" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
-  <br>
-  <i>Powered by Whabot Pro's automated WhatsApp engagement engine.</i>
+  <img src="./img/posent-whabot.webp" alt="POSENT and Whabot integration concept" width="80%" style="border-radius: 12px;">
 </p>
 
-<p align="center">
-  <img src="./img/POSENT-PRO VS POSENT FREE.webp" alt="POSENT PRO vs FREE" width="80%" style="border-radius: 12px;">
-  <br>
-  <i>Feature matrix: Compare PRO vs FREE benefits.</i>
-</p>
+> Historical visual assets are retained as part of the showcase. The **Module status** table defines current availability.
 
----
+## License and intellectual property
 
-## 👨‍💻 Credits & Intellectual Property
+The static landing page in this repository is distributed under the [Apache License 2.0](./LICENSE). This license neither publishes nor grants access to the POSENT PRO production source code, which is not part of the repository.
 
-Developed and maintained by **Nacho Torres** / **POSENT PRO**. All rights reserved.
-
-© 2026 POSENT PRO.
+POSENT and its commercial assets belong to their respective owners. © 2026 POSENT.

@@ -1,84 +1,76 @@
-# 🚀 POSENT PRO V1.0 — Commercial Web Showcase
+# 🚀 POSENT PRO V1.0 — Showcase comercial público
 
 <p align="center">
-  <b>es Español</b> | <a href="./README.en.md">us English</a>
+  <b>🇪🇸 Español</b> | <a href="./README.en.md">🇺🇸 English</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/RELEASE-v1.0.0-blue?style=flat-square" alt="Release">
-  <img src="https://img.shields.io/badge/MODULES-5_IN_1-purple?style=flat-square" alt="Modules">
-  <img src="https://img.shields.io/badge/DGII_READY-100%25-emerald?style=flat-square" alt="DGII">
-  <img src="https://img.shields.io/badge/WHABOT_PRO-INTEGRATED-cyan?style=flat-square" alt="Whabot">
-  <img src="https://img.shields.io/badge/SATISFACTION-4.9%2F5.0-orange?style=flat-square" alt="Rating">
-  <img src="https://img.shields.io/badge/LICENSE-PROPRIETARY-red?style=flat-square" alt="License">
+  <img src="https://img.shields.io/badge/RELEASE-v1.0.0-blue?style=flat-square" alt="Versión">
+  <img src="https://img.shields.io/badge/PRODUCTO-POSENT_PRO-purple?style=flat-square" alt="Producto">
+  <img src="https://img.shields.io/badge/ESTADO-SHOWCASE_PÚBLICO-emerald?style=flat-square" alt="Estado">
+  <img src="https://img.shields.io/badge/LANDING-APACHE--2.0-red?style=flat-square" alt="Licencia de la landing">
 </p>
 
 <p align="center">
-  <b>El Sistema Inteligente de Punto de Venta (POS), Taller de Reparaciones, Facturación Electrónica DGII e Integración Automatizada con WhatsApp.</b>
+  <b>Punto de venta para ventas, inventario, clientes, recibos, reportes y analíticas, con funciones orientadas a tiendas y talleres de reparación.</b>
 </p>
 
 <p align="center">
-  <a href="https://posntrd.online/landing/index.html"><b>🌟 Ver Demostración Web Interactiva en Vivo</b></a>
+  <a href="https://posentrd.com"><b>Visitar POSENT</b></a> ·
+  <a href="https://free.posentrd.com"><b>Abrir POSENT Free</b></a>
 </p>
 
 <p align="center">
-  <img src="./img/WHABOT-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO & WHABOT PRO" width="100%" style="border-radius: 16px;">
+  <img src="./img/WHABOT-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO y Whabot Pro" width="100%" style="border-radius: 16px;">
 </p>
-
----
-
-## ⚡ Módulos de Alto Rendimiento Integrados
-
-| Módulo POSENT PRO | Descripción Comercial | Capacidad Clave |
-|---|---|---|
-| **⚡ Ventas Rápidas & Caja POS** | Interfaz de cobro ultrarrápida con arqueo diario y tickets térmicos. | Procesa ventas en `< 4s` con lector de barra USB/Bluetooth |
-| **🛠️ Taller de Reparaciones PRO** | Gestión completa de servicio técnico para celulares, laptops y electrónica. | Impresión de etiquetas QR/Barcode & historial IMEI |
-| **💬 Bot de WhatsApp Whabot Pro** | Envío automático de recibos PDF y avisos de *"Reparación Lista"*. | Notificación inmediata a clientes sin intervención manual |
-| **🧾 Facturación DGII & e-CF** | Comprobantes fiscales autorizados B01, B02, B14, B15 y reportes 606/607. | Conformidad fiscal 100% para República Dominicana |
-| **📦 Inventario Multi-Sucursal** | Kardex inteligente, precios al por mayor/detalle y alertas de stock bajo. | Sincronización en la nube multi-usuario |
-
----
-
-## 🖼️ Galería del Sistema
-
-<p align="center">
-  <img src="./img/POSENT-PRO -TU NEGOCIO EN UN SOLO LUGAR.webp" alt="POSENT PRO Todo en Uno" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
-  <br>
-  <i>Tu negocio completo gestionado desde un único panel centralizado.</i>
-</p>
-
-<p align="center">
-  <img src="./img/POSENT-PRO-TIENDAS Y TALLERS.webp" alt="Especial para Tiendas y Talleres" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
-  <br>
-  <i>Especializado para Tiendas de Electrónica, Repuestos y Servicio Técnico.</i>
-</p>
-
-<p align="center">
-  <img src="./img/WHABOT-PRO-x-POSENT PRO.webp" alt="Whabot Pro Integration" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
-  <br>
-  <i>Potenciado por la tecnología de automatización de WhatsApp de Whabot Pro.</i>
-</p>
-
-<p align="center">
-  <img src="./img/POSENT-PRO VS POSENT FREE.webp" alt="POSENT PRO vs FREE" width="80%" style="border-radius: 12px;">
-  <br>
-  <i>Matriz de potencia: Compara los beneficios de la versión PRO vs FREE.</i>
-</p>
-
----
-
-## 🛡️ Aspectos Destacados de Seguridad & Rendimiento
 
 > [!IMPORTANT]
-> **RECURSOS OPTIMIZADOS**: Todas las capturas y gráficos de esta vitrina digital han sido convertidos al formato de última generación `.webp`, reduciendo el peso de carga en más de un 94% para garantizar una navegación fluida en dispositivos móviles.
+> Este repositorio contiene únicamente la landing, documentación y recursos públicos del showcase. No contiene el código fuente de la aplicación comercial ni código de producción, que permanecen privados.
 
-> [!NOTE]
-> **DESPLIEGUE CONTINUO**: Este repositorio estático está preparado para conectarse directamente con servicios de hosting de alto rendimiento como **Vercel**, **Netlify**, **Cloudflare Pages** o **GitHub Pages**.
+## Funciones principales
 
----
+| Módulo | Alcance |
+| --- | --- |
+| Ventas y recibos | Registro de ventas y emisión de recibos para la operación diaria. |
+| Inventario | Organización de productos y seguimiento de existencias. |
+| Clientes | Registro de clientes y consulta de actividad comercial. |
+| Reportes y analíticas | Seguimiento de información de ventas e inventario. |
+| Taller de reparaciones | Registro y seguimiento de trabajos de reparación. |
 
-## 👨‍💻 Créditos & Propiedad Intelectual
+## Estado de módulos
 
-Desarrollado y mantenido por **Nacho Torres** / **POSENT PRO**. Todos los derechos de marca, diseño e integraciones con **Whabot Pro** pertenecen a sus respectivos creadores.
+Leyenda: ✅ Disponible · 🧪 En pruebas · 🚧 En desarrollo · 🗺️ Roadmap
 
-© 2026 POSENT PRO. Todos los derechos reservados.
+| Módulo | Estado | Nota |
+| --- | --- | --- |
+| Ventas, recibos, inventario y clientes | ✅ Disponible | Operación principal del POS. |
+| Reportes y analíticas | ✅ Disponible | Seguimiento comercial. |
+| Taller de reparaciones | ✅ Disponible | Funciones para tiendas y talleres. |
+| Integración con Whabot | 🗺️ Roadmap | Notificaciones y automatizaciones planificadas; el alcance dependerá de la implementación. |
+| Módulo fiscal y compatibilidad DGII | 🚧 En desarrollo | Sujeto a requisitos y validaciones aplicables; no se presenta como certificado ni autorizado. |
+
+## Integraciones
+
+Las conexiones con servicios externos se plantean mediante APIs y webhooks. La integración con Whabot se describe como una capacidad planificada, sin afirmar que todos los flujos estén disponibles.
+
+## Galería
+
+<p align="center">
+  <img src="./img/posent-pro-todo-en-un-lugar.webp" alt="POSENT PRO — operación centralizada" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
+</p>
+
+<p align="center">
+  <img src="./img/posent-pro-tiendas-talleres.webp" alt="POSENT PRO — tiendas y talleres" width="80%" style="border-radius: 12px; margin-bottom: 20px;">
+</p>
+
+<p align="center">
+  <img src="./img/posent-whabot.webp" alt="Concepto de integración entre POSENT y Whabot" width="80%" style="border-radius: 12px;">
+</p>
+
+> Los recursos visuales históricos se conservan como parte del showcase. La tabla **Estado de módulos** define la disponibilidad vigente.
+
+## Licencia y propiedad intelectual
+
+La landing estática de este repositorio se distribuye bajo [Apache License 2.0](./LICENSE). Esta licencia no publica ni concede acceso al código de producción de POSENT PRO, que no forma parte del repositorio.
+
+POSENT y sus recursos comerciales pertenecen a sus respectivos titulares. © 2026 POSENT.

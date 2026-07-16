@@ -1201,23 +1201,6 @@ nav {
     }
 }
 
-/* Selector de planes para PayPal */
-#planSelector {
-    min-width: 180px;
-    display: inline-block;
-    margin-left: 8px;
-}
-
-/* Contenedor del botón de PayPal */
-#paypal-button-container {
-    width: 100%;
-    max-width: 350px;
-    margin: 0 auto 2rem auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
 .d-none {
     display: none !important;
 }
@@ -3433,3 +3416,58 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Credible public showcase states and media */
+.product-notice {
+  background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%);
+}
+
+.product-status-section {
+  background: #f8faff;
+}
+
+.status-table-wrapper {
+  overflow: hidden;
+  border: 1px solid rgba(79, 70, 229, 0.15);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 14px 35px rgba(79, 70, 229, 0.08);
+}
+
+.status-table th,
+.status-table td {
+  padding: 1rem;
+  border-color: rgba(79, 70, 229, 0.1);
+}
+
+.status-table th {
+  color: #312e81;
+  background: rgba(79, 70, 229, 0.06);
+}
+
+.arcade-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+  border: 2px solid rgba(79, 70, 229, 0.2);
+}
+
+.showcase-image {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  margin: 0 auto;
+  object-fit: contain;
+  transition: opacity 0.3s ease;
+}
+
+.showcase-image.is-changing {
+  opacity: 0.3;
+}
+
+.showcase-video {
+  width: min(100%, 860px);
+  background: #0f172a;
+}
+
+.thank-you-card {
+  max-width: 520px;
+}

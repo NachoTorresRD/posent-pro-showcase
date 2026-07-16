@@ -1,23 +1,7 @@
-Imágenes necesarias para el landing page:
+Inventario de recursos visuales públicos de POSENT PRO.
 
-1. pos-mockup.png
-- Imagen principal que muestra una interfaz de sistema POS
-- Tamaño recomendado: 800x600px
-- Debe mostrar una interfaz moderna de punto de venta
-
-2. Logo.png
-- Logo de POS NT
-- Tamaño recomendado: 180x60px
-- Fondo transparente
-
-3. testimonial1.jpg
-- Foto de perfil para testimonio
-- Tamaño recomendado: 150x150px
-- Formato cuadrado
-
-Puedes obtener imágenes de demostración de:
-- https://www.freepik.com (buscar "pos system mockup")
-- https://undraw.co (para ilustraciones SVG)
-- https://unsplash.com (para fotos de testimonios)
-
-Por favor, asegúrate de tener los derechos de uso de las imágenes que utilices. 
+- Los archivos WebP se utilizan preferentemente en la landing y los README.
+- Las versiones PNG/JPG se conservan como fuentes y recursos históricos.
+- No eliminar ni recomprimir imágenes sin comprobar primero todas sus referencias.
+- La disponibilidad de módulos se define en la sección "Estado de módulos" de la documentación, no en el texto histórico que pueda aparecer dentro de una imagen.
+- Verificar los derechos de uso antes de incorporar nuevos recursos o fotografías.
