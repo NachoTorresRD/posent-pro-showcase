@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./img/WHABOT-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO and Whabot Pro" width="100%" style="border-radius: 16px;">
+  <img src="./img/NAKKIO-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO and NAKKIO" width="100%" style="border-radius: 16px;">
 </p>
 
 > [!IMPORTANT]
@@ -46,12 +46,12 @@ Legend: ✅ Available · 🧪 In testing · 🚧 In development · 🗺️ Roadm
 | Sales, receipts, inventory, and customers | ✅ Available | Core POS operations. |
 | Reports and analytics | ✅ Available | Commercial tracking. |
 | Repair shop | ✅ Available | Features for stores and repair shops. |
-| Whabot integration | 🗺️ Roadmap | Planned notifications and automations; scope will depend on implementation. |
+| NAKKIO integration | ✅ Available | Synced web catalog, WhatsApp notifications, and AI customer agents. |
 | Fiscal module and DGII compatibility | 🚧 In development | Subject to applicable requirements and validation; not presented as certified or authorized. |
 
 ## Integrations
 
-Connections to external services are intended to use APIs and webhooks. Whabot integration is described as planned without claiming that every workflow is available.
+Connections to external services use APIs, webhooks, and 1-click pairing with [NAKKIO](https://nakkio.com) for web catalog sync and automated messaging.
 
 ## Gallery
 
@@ -64,7 +64,7 @@ Connections to external services are intended to use APIs and webhooks. Whabot i
 </p>
 
 <p align="center">
-  <img src="./img/posent-whabot.webp" alt="POSENT and Whabot integration concept" width="80%" style="border-radius: 12px;">
+  <img src="./img/posent-nakkio.webp" alt="POSENT PRO and NAKKIO integration" width="80%" style="border-radius: 12px;">
 </p>
 
 > Historical visual assets are retained as part of the showcase. The **Module status** table defines current availability.

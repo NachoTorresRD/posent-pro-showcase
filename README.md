@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./img/WHABOT-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO y Whabot Pro" width="100%" style="border-radius: 16px;">
+  <img src="./img/NAKKIO-X-POSENT-BG-OSCURO.webp" alt="POSENT PRO y NAKKIO" width="100%" style="border-radius: 16px;">
 </p>
 
 > [!IMPORTANT]
@@ -46,12 +46,12 @@ Leyenda: ✅ Disponible · 🧪 En pruebas · 🚧 En desarrollo · 🗺️ Road
 | Ventas, recibos, inventario y clientes | ✅ Disponible | Operación principal del POS. |
 | Reportes y analíticas | ✅ Disponible | Seguimiento comercial. |
 | Taller de reparaciones | ✅ Disponible | Funciones para tiendas y talleres. |
-| Integración con Whabot | 🗺️ Roadmap | Notificaciones y automatizaciones planificadas; el alcance dependerá de la implementación. |
+| Integración con NAKKIO | ✅ Disponible | Catálogo digital sincronizado, notificaciones por WhatsApp y agentes IA. |
 | Módulo fiscal y compatibilidad DGII | 🚧 En desarrollo | Sujeto a requisitos y validaciones aplicables; no se presenta como certificado ni autorizado. |
 
 ## Integraciones
 
-Las conexiones con servicios externos se plantean mediante APIs y webhooks. La integración con Whabot se describe como una capacidad planificada, sin afirmar que todos los flujos estén disponibles.
+Las conexiones con servicios externos se plantean mediante APIs, webhooks y enlace directo en 1 clic con [NAKKIO](https://nakkio.com) para catálogo web y mensajería automatizada.
 
 ## Galería
 
@@ -64,7 +64,7 @@ Las conexiones con servicios externos se plantean mediante APIs y webhooks. La i
 </p>
 
 <p align="center">
-  <img src="./img/posent-whabot.webp" alt="Concepto de integración entre POSENT y Whabot" width="80%" style="border-radius: 12px;">
+  <img src="./img/posent-nakkio.webp" alt="Integración entre POSENT PRO y NAKKIO" width="80%" style="border-radius: 12px;">
 </p>
 
 > Los recursos visuales históricos se conservan como parte del showcase. La tabla **Estado de módulos** define la disponibilidad vigente.
